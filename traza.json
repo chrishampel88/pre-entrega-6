@@ -1,0 +1,11 @@
+{
+  "pregunta": "¿Cuánto cuestan los planes Básico y Pro de NubeDemo y cuánto ahorraría en un año eligiendo Básico?",
+  "pasos": [
+    "Supervisor (paso 1): investigador",
+    "Investigador: buscar_precios(NubeDemo) -> {'servicio': 'NubeDemo', 'basico': 10000.0, 'pro': 16000.0}",
+    "Supervisor (paso 2): analista",
+    "Analista: calcular_ahorro(10000.0, 16000.0) -> {'diferencia_mensual': 6000.0, 'ahorro_anual': 72000.0}",
+    "Supervisor (paso 3): FINISH"
+  ],
+  "respuesta": "El plan Básico de NubeDemo cuesta 10,000 y el Pro 16,000. Al elegir el Básico, ahorras 72,000 al año."
+}
